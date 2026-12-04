@@ -76,5 +76,8 @@
     "typecheck": "tsc -p config/tsconfig.check.common.json && tsc -p config/tsconfig.check.node.json && tsc -p config/tsconfig.check.browser.json && tsc -p config/tsconfig.check.scripts.json && tsc -p config/tsconfig.check.mcp.json",
     "full": "yarn check:imports && yarn clean && yarn format:fix && yarn lint:fix && yarn typecheck && yarn build && yarn test:coverage"
   },
-  "packageManager": "yarn@4.19.0"
+  "packageManager": "yarn@4.19.0",
+  "resolutions": {
+    "tar": "^8.0.4"
+  }
 }
