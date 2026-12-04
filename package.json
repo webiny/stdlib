@@ -78,6 +78,7 @@
   },
   "packageManager": "yarn@4.19.0",
   "resolutions": {
+    "glob": "^14.0.7",
     "tar": "^8.0.4"
   }
 }
